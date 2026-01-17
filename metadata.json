@@ -1,0 +1,5 @@
+{
+  "name": "RandomFocus",
+  "description": "一款通过随机化任务列表来减少决策疲劳的效率应用，支持 AI 建议和自定义计时器。",
+  "requestFramePermissions": []
+}
